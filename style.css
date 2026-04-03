@@ -1,0 +1,94 @@
+body {
+	font-family: "EB Garamond", serif;
+	color: rgb(10, 10, 10);
+}
+h1 {
+	font-family : "Times"
+	font-size: 50px;
+	color: #000000;
+}
+h2{
+	color:#0a2472;
+	font-size: 35px;
+}
+h3{
+	 color: #000000;
+}
+a {
+	text-decoration: none;
+	color : #f72585;
+}
+
+a:hover {
+	color: white;
+}
+img-border {
+	border: 1px solide black;
+}
+leader {
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1)
+}
+.container {
+	padding: 60px;
+	margin:50px ;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+.img-font {
+	padding: 30px;
+	margin:50px ;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+.img-back {
+	padding: 20px;
+	margin:40px ;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+.img-turn {
+	padding: 20px;
+	margin:40px ;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+.img-floor {
+	padding: 20px;
+	margin:40px ;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+.img-ground {
+	padding: 20px;
+	margin:40px ;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+@media(max-width: 760px){
+	.container{
+		witdh: 600px;
+	}
+}
+@media(max-width: 500px) {
+	.container{
+		width: 400px;
+	}
+}
+.btn-back {
+    background-color: #fcd5ce;
+    padding:10px 15px;
+}
+.btn-back :hover {
+    backgroung-color: #d5bdaf;
+}
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+	text-align: center;
+}
+.list-inline li {
+	display: inline;
+	margin: 40px;
+	font-size:30px;
+}
+.list-inline :hover {
+    color:orange;
+}
